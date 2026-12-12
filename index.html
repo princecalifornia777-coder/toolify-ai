@@ -16,7 +16,7 @@ footer{border-top:1px solid #ffffff18;padding:25px 0;color:var(--muted);font-siz
 @media(max-width:800px){.categories{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){nav{gap:10px}nav a:not(.cta){display:none}.hero{padding:55px 0 35px}.categories{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.feature{display:block}.feature .cta{display:inline-block;margin-top:10px}}
 </style></head><body>
-<header><div class="wrap nav"><a class="brand" href="#">✦ Toolify <span class="mint">AI</span></a><nav><a href="#categories">Categories</a><a href="#tools">Explore tools</a><a class="cta" href="#tools">Get started</a></nav></div></header>
+<header><div class="wrap nav"><a class="brand" href="#">✦ Toolify <span class="mint">AI</span></a><nav><a href="#categories">Categories</a><a href="#tools">Explore tools</a><a href="about.html">About</a><a href="contact.html">Contact</a><a class="cta" href="#tools">Get started</a></nav></div></header>
 <div class="hero wrap"><span class="pill">✦ Your directory for discovering AI</span><h1>Find the AI tools.<br><span class="gradient">Make ideas happen.</span></h1><p>Explore useful AI tools for writing, design, video, coding and productivity — thoughtfully collected in one place.</p><div class="search"><input id="search" placeholder="Search tools or what you want to do…" aria-label="Search AI tools"><button id="searchBtn">Search tools</button></div><div class="meta"><b>12</b> starter tools · <b>5</b> categories · One helpful directory</div></div>
 <main class="wrap content">
 <div id="categories"><div class="heading"><h2>Explore by category</h2><p>Start with the kind of work you want to do.</p></div><div class="categories">
@@ -38,7 +38,7 @@ footer{border-top:1px solid #ffffff18;padding:25px 0;color:var(--muted);font-siz
 <article class="card" data-category="Productivity" data-search="notion ai notes productivity workspace"><div class="top"><span class="icon">📚</span><h3>Notion AI</h3></div><p>Organize notes, summarize information and support team workflows.</p><div class="bottom"><span>Productivity</span><a class="visit" href="https://www.notion.com/product/ai" target="_blank" rel="noopener">Visit ↗</a></div></article>
 </div><div class="empty" id="empty">No matching tools found. Try another search or category.</div></div>
 <div class="feature"><div><h2>One place to discover what AI can do.</h2><p>Toolify AI helps you explore tools for your next idea, project or task.</p></div><a class="cta" href="#tools">Explore directory ↗</a></div>
-</main><footer><div class="wrap foot"><span><b>✦ Toolify AI</b> · Discover. Explore. Create.</span><span>© 2026 Toolify AI. Independent directory.</span></div></footer>
+</main><footer><div class="wrap foot"><span><b>✦ Toolify AI</b> · Discover. Explore. Create.</span><span><a href="about.html">About</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy Policy</a></span><span>© 2026 Toolify AI. Independent directory.</span></div></footer>
 <script>
 const cards=[...document.querySelectorAll('.card')],search=document.getElementById('search'),filters=[...document.querySelectorAll('.filter')],empty=document.getElementById('empty');let category='All';
 function update(){let q=search.value.trim().toLowerCase(),n=0;cards.forEach(c=>{let ok=(category==='All'||c.dataset.category===category)&&(c.dataset.search+' '+c.innerText).toLowerCase().includes(q);c.style.display=ok?'flex':'none';if(ok)n++});empty.style.display=n?'none':'block'}
